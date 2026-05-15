@@ -1,0 +1,21 @@
+
+<style>
+body{background-color: white;
+  text-align: contrar;
+  
+}
+h1{
+  margin: 30px;
+  text-align: center;
+}
+
+.contenedor{
+  background-color: orange;
+  width:300px;
+  height: 600px;
+  border-radius: 24px;
+}
+#imagen{
+  margin-left: 50px;
+  
+}
